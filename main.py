@@ -7,7 +7,7 @@ def temp_convert(e):
 
     Celsius = float(document.getElementById('F').value)
 
-    Final_Celsius = ((Celsius * 5/9) - 32.00)
+    Final_Celsius = ((Celsius -32) * 5/9)
 
     if Final_Celsius >= 37.80:
         display(f'Your temperature is {Final_Celsius:.2f} degrees Celsius; you have a fever', target = 'output1')
@@ -20,4 +20,5 @@ def temp_convert(e):
 
 
     
+
 
